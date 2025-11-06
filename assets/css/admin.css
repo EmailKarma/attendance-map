@@ -1,0 +1,3 @@
+.attendance-admin-grid { display: grid; grid-template-columns: 340px 1fr; gap: 20px; }
+.attendance-admin-grid label { display:block; font-weight:600; margin-bottom:4px; }
+.attendance-admin-grid input { width:100%; }

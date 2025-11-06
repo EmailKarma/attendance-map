@@ -1,0 +1,3 @@
+.attendance-map-wrap { width: 100%; }
+.attendance-map { width: 100%; border: 1px solid #ddd; border-radius: 8px; }
+.leaflet-tooltip { font-size: 13px; }
