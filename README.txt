@@ -1,6 +1,6 @@
 Attendance Map (World) — WordPress Plugin
-Version: 1.0.0
-Built: 2025-11-06T20:11:53.527760Z
+Version: 1.1.6
+Built: 2025-11-06
 
 Installation
 1) Upload the 'attendance-map' folder to wp-content/plugins/
@@ -24,14 +24,7 @@ Security
 - Admin UI requires manage_options capability and nonces.
 - Inputs are validated and sanitised.
 
-
-Version management
-- Plugin version: 1.0.4
-- On activation and on each load, the plugin stores/compares 'attendance_map_version' in wp_options.
-- Add migrations in Attendance_DB::maybe_upgrade($from, $to) when schema or data changes are required.
-
-
-Local Leaflet (since 1.1.5)
+Local Leaflet (since 1.1.6)
 - This plugin now loads Leaflet from local files to avoid CDN/firewall issues.
 - Upload Leaflet 1.9.4 files to: wp-content/plugins/attendance-map/assets/vendor/leaflet/
   - leaflet.css
